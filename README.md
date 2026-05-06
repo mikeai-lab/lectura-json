@@ -1,5 +1,5 @@
 # lectura-json
-Estructura de trabajo usando lenguaje de programación JAVA usando listas y arrays, usando MAVEN y archivos JSON como fuente de datos, generando algunos casos prácticos.
+Estructura de trabajo usando lenguaje de programación JAVA usando listas y arrays usando MAVEN, archivos JSON como fuente de datos, generando algunos casos prácticos.
 
 ## 🛠️ Tech Stack
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
